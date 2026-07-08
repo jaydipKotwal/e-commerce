@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+
+    <style>
+        @media only screen and (max-width:600px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .content {
+                padding: 20px !important;
+            }
+        }
+    </style>
+
+</head>
+<body style="margin:0;padding:0;background:#f2f4f7;font-family:Arial, Helvetica, sans-serif;">
+
+    <table width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="center" style="padding:30px 10px;">
+
+                <table class="container" width="550" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.07);">
+
+                    <!-- Header -->
+                    <tr>
+                        <td style="background:#0d6efd;padding:22px;color:white;font-size:18px;font-weight:600;border-radius:12px 12px 0 0;text-align:center;">
+                            Order Successfully Placed 🎉
+                        </td>
+                    </tr>
+
+                    <!-- Content -->
+                    <tr>
+                        <td class="content" style="padding:28px; text-align:left;">
+
+                            <h2 style="margin:0 0 10px 0;font-size:22px;color:#111;">
+                                Hello, [UserName]
+                            </h2>
+
+                            <p style="font-size:15px;color:#555;margin:0 0 15px 0;line-height:1.6;">
+                                Your order has been placed successfully and a confirmation email has been sent to you.
+                            </p>
+
+                            <p style="font-size:15px;color:#444;margin:0 0 12px 0;">
+                                <strong>Order Number:</strong> [OrderNo.]
+                            </p>
+
+                            <div style="text-align:center;margin-top:25px;">
+                                <a href="{{VIEW_ORDER_LINK}}"
+                                   style="background:#0d6efd;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-size:15px;font-weight:600;display:inline-block;">
+                                    View Your Order
+                                </a>
+                            </div>
+
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td style="padding:18px 28px;text-align:center;font-size:12px;color:#777;">
+                            © {{YEAR}} {{COMPANY_NAME}} — All rights reserved.
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

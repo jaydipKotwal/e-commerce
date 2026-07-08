@@ -1,0 +1,73 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Admin/NewMasterPage.master" AutoEventWireup="true" CodeFile="SpecificationList.aspx.cs" Inherits="Admin_SpecificationList" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="Heder" Runat="Server">
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="MainContent" Runat="Server">
+
+     <div class="container-fluid">
+      <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mt-4 text-gray-800">Specification List</h1>
+          <a href="SpecificationForm.aspx" class="d-none d-sm-inline-block mt-4 btn btn-sm btn-primary shadow-sm">Add</a>
+    </div>
+
+         
+           <div class="card shadow mb-4">
+            <div class="card-header">
+                <h5>Category list</h5>
+            </div>
+                <div class="card-body">
+
+                <asp:GridView ID="SpecificationTypeGridView" CssClass="table" runat="server" AutoGenerateColumns="False" OnRowCommand="SpecificationTypeGridView_RowCommand"  >
+                    <Columns>
+
+                        <asp:TemplateField HeaderText="Id">
+                            <ItemTemplate>
+                                <%#Eval("SpecificationID") %>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField HeaderText="Specification Name">
+                            <ItemTemplate>
+                                <%#Eval("SpecifiName") %>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        
+                        <asp:TemplateField HeaderText="Specification Type">
+                            <ItemTemplate>
+                                <%#Eval("SpecifiType") %>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField HeaderText="Status">
+                            <ItemTemplate>
+                                <%#Eval("SpecifiStatus") %>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+
+
+                        <asp:TemplateField HeaderText="Edit">
+                            <ItemTemplate>
+
+                                <%--qurystring pass--%>
+                                <a href="SpecificationForm.aspx?SpecificationTypeId=<%#Eval("SpecificationID") %>" class="btn btn-secondary">Edit</a>
+                            </ItemTemplate>
+                        </asp:TemplateField>
+                        <asp:TemplateField HeaderText="Delete">
+                            <ItemTemplate>
+                                <asp:Button class="btn btn-danger" OnClientClick="return confirm('Are you sure you want to proceed?');" runat="server" Text="Delete" ID="deletbtn" CommandArgument='<%#Eval("SpecificationID") %>' CommandName="DeleteBtn" />
+
+                            </ItemTemplate>
+                        </asp:TemplateField>
+
+                    </Columns>
+                </asp:GridView>
+
+
+
+            </div>
+               </div>
+
+        </div>
+
+</asp:Content>
+<asp:Content ID="Content3" ContentPlaceHolderID="JavaScript" Runat="Server">
+</asp:Content>
+

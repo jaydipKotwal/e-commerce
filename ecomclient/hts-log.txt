@@ -1,0 +1,15 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 02 Sep 2025 10:08:42 at https://html.narzotech.com/zenis/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://html.narzotech.com/zenis/index.html -O1 "D:\visual studio\Data Base\Template\ecomclient" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:10:34	Error: 	"Not Found" (404) at link https://html.narzotech.com/zenis/assets/images/blog_owner_bg.jpg (from https://html.narzotech.com/zenis/assets/css/style.css)
+10:10:34	Error: 	"Not Found" (404) at link https://html.narzotech.com/zenis/blogs_details.html (from https://html.narzotech.com/zenis/home_grocery.html)
+10:10:34	Error: 	"Not Found" (404) at link https://html.narzotech.com/zenis/cart_view.html (from https://html.narzotech.com/zenis/home_beauty.html)
+10:10:34	Error: 	"Not Found" (404) at link https://html.narzotech.com/zenis/shoop.html (from https://html.narzotech.com/zenis/home_gadgets.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 53 seconds : 462 links scanned, 457 files written (24634006 bytes overall) [17580044 bytes received at 155575 bytes/sec], 9115366 bytes transferred using HTTP compression in 111 files, ratio 20%, 57.7 requests per connection
+(4 errors, 0 warnings, 0 messages)
